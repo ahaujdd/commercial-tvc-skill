@@ -1,0 +1,51 @@
+{
+  "brand": {
+    "nameCn": "BRAND_CN",
+    "nameEn": "BRAND EN",
+    "campaignTag": "SEASONAL SIGNATURE DUO",
+    "sku1Name": "SKU 1 NAME",
+    "sku1Sub": "SKU 1 SUBTITLE",
+    "sku2Name": "SKU 2 NAME",
+    "sku2Sub": "SKU 2 SUBTITLE",
+    "footerNote": "IMAGE FOR REFERENCE ONLY"
+  },
+  "palette": {
+    "bgPrimary": "#F6F2EA",
+    "bgSecondary": "#EBE3D5",
+    "surfaceCard": "#FFFFFF",
+    "inkPrimary": "#1E1A16",
+    "inkSecondary": "#5C5348",
+    "accent": "#8C6D46",
+    "scrimTop": "rgba(16, 14, 12, 0.56)",
+    "frameBorder": "rgba(30, 26, 22, 0.14)"
+  },
+  "typography": {
+    "displayFontFile": "brand-display.ttf",
+    "displayFontFamily": "BrandDisplay",
+    "displayWeight": 600,
+    "letterSpacingEm": 0.06
+  },
+  "assets": {
+    "sku1Cutout": "stills/sku1-cutout.png",
+    "sku2Cutout": "stills/sku2-cutout.png",
+    "tabletopFlatlay": "stills/tabletop-flatlay.png",
+    "masterAudio": "audio/final-mix.wav"
+  },
+  "clips": {
+    "s3": { "file": "clips/s3.mp4", "trimStartSec": 0.5 },
+    "s4": { "file": "clips/s4.mp4", "trimStartSec": 0.5 },
+    "s5": { "file": "clips/s5.mp4", "trimStartSec": 0.5 },
+    "s6a": { "file": "clips/s6a.mp4", "trimStartSec": 0.5 },
+    "s6b": { "file": "clips/s6b.mp4", "trimStartSec": 0.5 }
+  },
+  "scenes": {
+    "s2": { "eyebrow": "ACT 02", "headline": "HEADLINE S2", "subline": "SUBLINE S2", "tone": "dark" },
+    "s3": { "eyebrow": "ACT 03", "headline": "HEADLINE S3", "subline": "SUBLINE S3", "tone": "light" },
+    "s4": { "eyebrow": "ACT 04", "headline": "HEADLINE S4", "subline": "SUBLINE S4", "tone": "light" },
+    "s5": { "eyebrow": "ACT 05", "headline": "HEADLINE S5", "subline": "SUBLINE S5", "tone": "light" },
+    "s6a": { "eyebrow": "SKU 01", "headline": "SKU 1 HEADLINE", "subline": "SKU 1 FLAVOR", "tone": "light" },
+    "s6b": { "eyebrow": "SKU 02", "headline": "SKU 2 HEADLINE", "subline": "SKU 2 FLAVOR", "tone": "light" },
+    "s7": { "eyebrow": "SIGNATURE CRAFT", "headline": "HERO PUNCHLINE" },
+    "s8": { "eyebrow": "SEASONAL DUO", "headline": "FINAL KV TITLE", "subline": "SKU 1 × SKU 2", "ctaPill": "NOW AVAILABLE" }
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+output/
+qa/
+*.mp4
+*.mov
+*.wav
+*.mp3
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local

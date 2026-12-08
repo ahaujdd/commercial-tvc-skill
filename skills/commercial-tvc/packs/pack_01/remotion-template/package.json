@@ -1,0 +1,20 @@
+{
+  "name": "commercial-tvc-pack-01",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render CommercialTVC ../output/commercial-tvc-50fps.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p",
+    "still": "remotion still CommercialTVC"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242",
+    "@remotion/cli": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

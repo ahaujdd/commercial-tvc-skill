@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "defaultPack": "pack_01",
+  "packs": [
+    {
+      "id": "pack_01",
+      "name": "8-Act Fast-Cut Commercial TVC (22s)",
+      "description": "9:16 vertical 50fps 8-act commercial brand TVC: suspended duo hook, 4-act ingredient bombardment, split-screen elevator cup swap on 90-degree flat-lay tabletop, 3-column reverse scroll climax, and 5-second KV lockup. Requires only 5 x 2s Google Flow clips.",
+      "resolution": { "width": 1080, "height": 1920 },
+      "fps": 50,
+      "durationSec": 22.0,
+      "durationFrames": 1100,
+      "flowSlots": [
+        { "slot": "S3", "aspectRatio": "9:16", "targetSec": 2.0, "role": "Hero ingredient macro 1 (e.g., underwater splash / dry roast)" },
+        { "slot": "S4", "aspectRatio": "9:16", "targetSec": 2.0, "role": "Hero ingredient macro 2 (e.g., tea unfurl / fruit / texture)" },
+        { "slot": "S5", "aspectRatio": "9:16", "targetSec": 2.0, "role": "Signature liquid wave or solid scoop climax" },
+        { "slot": "S6A", "aspectRatio": "16:9", "targetSec": 2.2, "role": "Split-screen upper backdrop for SKU 1" },
+        { "slot": "S6B", "aspectRatio": "16:9", "targetSec": 2.2, "role": "Split-screen upper backdrop for SKU 2" }
+      ],
+      "bestFor": ["beverage", "tea", "coffee", "dessert", "bakery-duo", "fmcg"],
+      "path": "packs/pack_01"
+    }
+  ]
+}
